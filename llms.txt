@@ -1,0 +1,19 @@
+# java-nonprofit-rate-limited-worker
+
+> A Java queue worker for donor receipts, volunteer reminders, and campaign reports with a DLQ.
+
+## What this repository proves
+
+User outcome: A runnable migration-shaped worker with bounded consumption, explicit acknowledgements, and a separate DLQ.
+Use case: nonprofit-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `Idempotency-Key`
+
+Infrai capabilities used: queue.create, queue.publish, queue.consume, queue.ack, queue.nack
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/worker/QueueWorkerTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
